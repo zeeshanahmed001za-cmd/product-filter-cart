@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Product Filter</title>
+  </head>
+
+  <body>
+    <h1>Product Filter</h1>
+    <div class="filterlay">
+      <input
+        type="text"
+        id="search"
+        class="searchIn"
+        placeholder="Search products..."
+      />
+
+      <select id="category" class="cat">
+        <option value="all">All</option>
+        <option value="electronics">Electronics</option>
+        <option value="clothing">Clothing</option>
+        <option value="accessories">Accessories</option>
+        <option value="home">Home</option>
+      </select>
+    </div>
+    <div id="products" class="productContainer"></div>
+    <div class="cart">
+      <h2>Shopping Cart</h2>
+
+      <div id="cart-items"></div>
+
+      <p>Total: ₹<span id="cart-total">0</span></p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
